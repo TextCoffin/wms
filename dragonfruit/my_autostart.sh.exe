@@ -1,0 +1,15 @@
+#!/bin/sh
+
+export XDG_RUNTIME_DIR="/run/user/$(id -u)"
+export XDG_SESSION_TYPE=wayland
+export XDG_CURRENT_DESKTOP=wlroots
+dbus-update-activation-environment --all
+
+killall -9 xdg-desktop-portal-halley 2>/dev/null || true
+gentoo-pipewire-launcher &
+sleep 1
+/usr/libexec/xdg-desktop-portal -r &
+
+swaybg -i /home/textcoffin/Wallpapers/fluffy.png -m fill &
+
+

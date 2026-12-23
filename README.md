@@ -2,16 +2,19 @@
 
 <details>
 
-<summary>wayland</summary>
-    [halley](https://github.com/TextCoffin/wms/halley) <br>
-    [dragonfruit](https://github.com/TextCoffin/wms/dragonfruit) <br>
+<summary>wayland</summary> <br>
+
+    [halley](https://github.com/TextCoffin/wms/tree/main/halley) <br>
+    [dragonfruit](https://github.com/TextCoffin/wms/tree/main/dragonfruit) <br>
+
 
 </details>
 
 
-
 <details>
-<summary>x11</summary>
+<summary>x11</summary> <br>
+
+
     [vxwm](https://github.com/TextCoffin/vxwm-keybinds-config.git) <br>
 
 
